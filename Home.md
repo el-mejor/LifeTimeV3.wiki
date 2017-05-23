@@ -8,6 +8,7 @@ LifeTimeV3 is a tool to generate time lines, e.g. of your life.
 * Color the objects randomly or define own colors
 * Move objects or labels from their default position
 * Group elements in Folders, elements in the same folder are placed in a line
+* Zooming and moving around in large diagrams
 * Insert generic text with placeholders: e.g. ##years#
 * Export to PNG
 * Saving timelines in XML files allow manual adaptions in every TXT editor
