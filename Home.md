@@ -2,4 +2,12 @@ Welcome to the LifeTimeV3 wiki!
 
 LifeTimeV3 is a tool to generate time lines, e.g. of your life.
 
-![](https://github.com/el-mejor/LifeTimeV3/blob/master/screenshot_example_prj.png)
+![](https://github.com/el-mejor/LifeTimeV3/blob/master/screenshot_example_prj.png)  
+
+* Adding Markers, Timespans and Events
+* Color the objects randomly or define own colors
+* Insert generic text with placeholders: e.g. ##years#
+* Export to PNG
+* Saving timelines in XML files allow manual adaptions in every TXT editor
+* Supports German and English
+* I guess the functions all are self explanatory
