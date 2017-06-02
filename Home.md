@@ -12,5 +12,5 @@ LifeTimeV3 is a simple tool to generate time lines, e.g. of your life or your pr
 * Insert generic text with placeholders: e.g. ##years#
 * Export to PNG
 * Saving timelines in XML files allow manual adaptions in every TXT editor
-* Supports German and English, just modify LifeTimeV3.exe.config ("Language" setting to either "DE" or "EN")
+* Supports German and English, just modify LifeTimeV3.exe.config ("Language" setting to either "DE" or "EN") or use EDITOR menu
 * I guess the functions all are self explanatory
